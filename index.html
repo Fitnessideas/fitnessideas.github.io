@@ -538,7 +538,7 @@ S.readyP = new Promise(function (res) {
 });
 function setWho() { var w = $('who'); if (S.user) { w.textContent = S.user.name.split(' ')[0]; w.setAttribute('data-i', (S.user.name.trim().charAt(0) || '?').toUpperCase()); } else { w.textContent = ''; } }
 function signed() { return !!(S.user && S.user.acc); }
-var DEFAULT_LEVELS = ['Member', 'Supervisor', 'World Team', 'GET Team', 'Millionaire Team', 'Presidents Team'];
+var DEFAULT_LEVELS = ['Associate', 'Supervisor', 'World Team', 'Active World Team', 'GET Team', 'GET Team 2500', 'Millionaire Team', 'Millionaire Team 7500', 'President Team', 'President Team 15K', 'President Team 20K', 'President Team 30K', 'President Team 40K', 'President Team 50K'];
 function levels() { var l = S.settings && S.settings.levels; return (l && l.length) ? l : DEFAULT_LEVELS; }
 function gateCard() { return '<div class="card"><p class="lead">' + t('need_acc') + '</p><a class="btn block" id="g-go" href="#/me">' + t('need_acc_btn') + '</a></div>'; }
 function evById(id) { return S.events.filter(function (e) { return e.id === id; })[0]; }
