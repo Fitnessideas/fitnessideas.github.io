@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.fitnessideas.twa",
+        "sha256_cert_fingerprints": ["41:DD:A2:50:78:5F:94:70:8A:30:50:F0:76:9F:2B:CD:83:22:BD:1C:E9:8F:B0:97:1C:8E:60:77:2D:7B:7E:26"]
+      }
+    }]
